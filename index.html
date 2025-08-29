@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laberinto</title>
+    <link rel="Shortcut Icon" type="image/x-icon" href="Laberinto.ico" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="goalForm" class="modal"
+        style="display:none;position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+        <p><span style="font-size: 80px">&#127942;</span><br><br>¡Felicidades, llegaste a la meta!</p>
+        <button id="finishButton">Reiniciar</button>
+    </div>
+
+
+    <div id="collisionForm"
+        style="display:none;position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+
+        <p><span style="font-size: 80px">&#128165;</span><br><br>Cuidado! Has chocado con un muro.</p>
+        <button onclick="hideCollisionForm()" id="choqueButton">Cerrar</button>
+    </div>
+
+    <div id="timeUpForm"
+        style="display:none;position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+
+        <p><span style="font-size: 80px">&#9203;</span><br><br>¡Se ha acabado el tiempo!</p>
+        <button id="timeButton">Reiniciar</button>
+    </div>
+    <div id="startForm"
+        style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+        <p>El tiempo empieza a correr cuando presiones "Iniciar"</p>
+        <button id="startButton">Iniciar</button>
+    </div>
+
+    <div id="timer" style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); font-size: 20px;">1:00
+    </div>
+    <button id="resetButton" style="position: absolute; top: 10px; right: 10px;">Reiniciar</button>
+    <img src="Laberinto.jpg" alt="Laberinto" class="top-right-image"
+        style="position: absolute; top: 65px; right: 10px; width: 105px; border-radius: 10px; border: 1px solid #000">
+
+
+
+    <div id="endForm"
+        style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+        <p>El tiempo se ha agotado</p>
+        <button id="acceptButton">Aceptar</button>
+    </div>
+
+    <button class="control-button" id="leftButton">&#60;</button>
+    <button class="control-button" id="forwardButton">&#94;</button>
+    <button class="control-button" id="rightButton">&#62;</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script> <!-- JS externo -->
+</body>
+
+</html>
